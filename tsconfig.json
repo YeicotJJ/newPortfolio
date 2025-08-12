@@ -1,0 +1,10 @@
+    {
+      "compilerOptions": {
+        "jsx": "react-jsx",
+        "baseUrl": ".",
+        "paths": {
+          "@/*": ["./src/*"] // Or wherever your source files are located
+        }
+        // ... other compiler options
+      }
+    }
