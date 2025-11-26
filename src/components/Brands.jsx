@@ -4,7 +4,7 @@ import { Marquee } from '../components/magicui/marquee.tsx';
 
 export default function Brands() {
     return (
-        <Grid sx={{ width: '50vw' }}>
+        <Grid sx={{ width: {xs:'90vw', md:'40vw'} }}>
             <Marquee>
 
                 {/* React */}
